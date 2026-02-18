@@ -1,0 +1,218 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #ffffff;
+  color: #111;
+}
+
+.header {
+  display: flex;
+  position: fixed;
+  z-index: 2;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #000;
+  color: #fff;
+  width: 100%;
+  top: 0;
+}
+.nameLogo{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  display: flex;
+  gap: 1rem;  
+
+}
+.Main-logo{
+  background-color: white;
+  border-radius: 10px;
+}
+.header a {
+  color: #fff;
+  margin-left: 1.5rem;
+  text-decoration: none;
+}
+
+.logo {
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #111;
+  color: #fff;
+  margin-top: 50px;
+}
+
+.hero button {
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.5rem;
+  border: 2px solid #fff;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background: #fff;
+  color: #000;
+}
+
+.grid-section {
+  padding: 3rem 2rem;
+}
+.allstay-grid-section{
+  padding: 3rem 2rem;
+  margin-top: 50px;
+}
+
+.grid-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.allstay-grid-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.grid {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #eee;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 1rem;
+}
+
+.card-content h3 {
+  margin-bottom: 0.5rem;
+}
+
+.card-content p {
+  color: #555;
+}
+
+.card-content button {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #000;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+}
+
+.card-content button:hover {
+  background: #fff;
+  color: #000;
+}
+
+.footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #000;
+  color: #fff;
+  margin-top: 2rem;
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+
+
+.details-page {
+  max-width: 900px;
+  margin: auto;
+  padding: 2rem;
+}
+
+.details-image {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+.details-title {
+  margin-bottom: 1rem;
+}
+
+.details-description {
+  color: #444;
+  line-height: 1.6;
+}
+
+.Backbutton {
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.5rem;
+  border: 2px solid #000000;
+  background: black;
+  color: #fff;
+  cursor: pointer;
+}
+
+.Backbutton:hover {
+  background: #fff;
+  color: #000;
+}
+
+.contact-page {
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.contact-card {
+  background: #000000;
+  color: #ffffff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.contact-logo {
+  width: 120px;
+  margin-bottom: 1rem;
+}
+
+.company-name {
+  margin-bottom: 1.5rem;
+}
+
+.contact-info p {
+  margin: 0.5rem 0;
+  font-size: 16px;
+}
